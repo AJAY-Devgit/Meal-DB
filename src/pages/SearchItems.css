@@ -1,0 +1,44 @@
+.SearchItems-container{
+    margin: 25px auto;
+    max-width: var(--MAX-WIDTH);
+    padding: 15px 30px;
+}
+
+.SearchItems-container>h3{
+    font-size: 1.3rem;
+    text-transform: capitalize;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.SearchItems-container>p{
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 25px 0;
+}
+
+.SearchItems{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(5, minmax(150px, 220px));
+    gap: 45px;
+    justify-items: start;
+}
+
+@media screen and (max-width:1400px) {
+    .SearchItems {
+        grid-template-columns: repeat(4, minmax(130px, 200px));
+        gap: 35px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .SearchItems {
+        grid-template-columns: repeat(2, minmax(120px, 150px));
+        gap: 25px;
+        justify-content: center;
+        justify-items: stretch;
+        position: relative;
+    }
+}

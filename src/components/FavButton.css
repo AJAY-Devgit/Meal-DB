@@ -1,0 +1,19 @@
+.fav-btn {
+    background-color: rgba(255, 255, 255, 0.719);
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #333;
+    font-size: 1.4rem;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.fav-btn>ion-icon[name="heart"] {
+    color: rgb(255, 70, 70);
+}

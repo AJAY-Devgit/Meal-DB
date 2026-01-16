@@ -1,0 +1,54 @@
+.favourites-container {
+    margin: 0 auto;
+    margin-top: 25px;
+    max-width: var(--MAX-WIDTH);
+    min-height: calc(100vh - 120px);
+    padding: 15px 30px;
+}
+
+.favourites-container>h3{
+    color: #444;
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.favourites-container>h3>ion-icon{
+    color: rgb(25, 68, 50);
+    margin-left: 2px;
+}
+
+.favourites-container>p{
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 25px 0;
+}
+
+.favourites {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(220px, 1fr));
+    gap: 45px;
+    justify-items: start;
+}
+
+@media screen and (max-width:1400px) {
+    .favourites {
+        grid-template-columns: repeat(4, minmax(180px, 1fr));
+    }
+}
+@media screen and (max-width:900px) {
+    .favourites {
+        grid-template-columns: repeat(3, minmax(200px, 1fr));
+    }
+}
+
+@media screen and (max-width:768px) {
+    .favourites {
+        grid-template-columns: repeat(2, minmax(120px, 150px));
+        gap: 25px;
+        justify-content: center;
+        justify-items: stretch;
+    }
+}

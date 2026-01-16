@@ -1,0 +1,51 @@
+.categoryFoods-container{
+    margin: 0 auto;
+    margin-top: 25px;
+    max-width: var(--MAX-WIDTH);
+    padding: 15px 30px;
+}
+
+.category-heading{
+    margin-bottom: 30px;
+    color: rgb(88, 88, 88);
+    display: inline-block;
+    position: relative;
+
+    &::after{
+        content: "";
+        width: 45%;
+        height: 3px;
+        position: absolute;
+        bottom: -3px;
+        right: 0;
+        background-color: var(--LINE-COLOR);
+    }
+}
+
+.categoryFoods{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(5, minmax(150px, 220px));
+    gap: 45px;
+    justify-items: start;
+}
+
+/* .categoryFoods>a{
+    text-decoration: none;
+} */
+
+@media screen and (max-width:1400px) {
+    .categoryFoods {
+        grid-template-columns: repeat(4, minmax(130px, 200px));
+    }
+}
+
+@media screen and (max-width:768px) {
+    .categoryFoods {
+        grid-template-columns: repeat(2, minmax(120px, 150px));
+        gap: 25px;
+        justify-content: center;
+        justify-items: stretch;
+        position: relative;
+    }
+}

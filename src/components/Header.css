@@ -1,0 +1,93 @@
+@font-face {
+    font-family: foodpacker;
+    src: url(./foodpacker/Foodpacker.otf);
+}
+
+.header{
+    background: var(--HEADER-BG);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.473);
+    /* position: sticky;
+    top: 0;
+    z-index: 79; */
+}
+
+header{
+    max-width: var(--MAX-WIDTH);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style-type: none;
+    color: #dddddd;
+}
+
+header nav li>a{
+    text-decoration: none;
+    color: inherit;
+
+    &:hover{
+        color: #fff;
+    }
+}
+
+header>nav{
+    display: flex;
+    column-gap: 25px;
+    text-align: center;
+}
+
+header nav>a.logo{
+    text-decoration: none;
+    font-family: foodpacker;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.search-box{
+    display: flex;
+    column-gap: 5px;
+    position: relative;
+}
+
+.search-box> :is(.searchFood, .searchBtn){
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    outline: none;
+}
+
+#search_input{
+    padding-right: 40px;
+}
+
+.searchBtn{
+    position: absolute;
+    right: 0;
+    border-radius: 0 3px 3px 0 !important;
+
+    &:hover{
+        background-color: #7e7e7e93;
+    }
+}
+
+
+
+@media screen and (max-width:768px){
+    header{
+        flex-direction: column;
+        row-gap: 15px;
+        padding: 15px 0;
+    }
+    header>nav{
+        flex-direction: column;
+        row-gap: 15px;
+    }
+}
